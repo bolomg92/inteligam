@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Inteligam</title>
+    <link rel="stylesheet" href="estilos.css" />
+
+</head>
+<body class="login-page">
+
+    <div class="container-page" id="Container">
+        <div class="login-container" id="LoginContainer">
+            <h1 class="title">Iniciar sesión</h1>
+            <form id="loginForm" novalidate>
+                <div class="input-line-container">
+                    <span class="name-input">Usuario</span>
+                    <input type="text" name="usuario" class="input-line" placeholder="Usuario" required minlength="3" autocomplete="username" />
+                </div>
+                <div class="input-line-container">
+                    <span class="name-input">Contraseña</span>
+                    <input type="password" name="password" class="input-line" placeholder="Contraseña" required minlength="6" autocomplete="current-password" />
+                </div>
+                <input type="submit" value="Entrar" class="button-login" />
+                 
+            </form>
+        </div>
+    </div>
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+<script src="js/login.js"></script>
+</body>
+</html>
+
